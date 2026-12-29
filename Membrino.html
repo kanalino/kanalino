@@ -10,7 +10,7 @@
 body:before{content:"";position:fixed;inset:-30%;z-index:-3;background:radial-gradient(ellipse at 18% 18%,#46247766,transparent 35%),radial-gradient(ellipse at 85% 35%,#006d7860,transparent 34%),radial-gradient(ellipse at 50% 90%,#56234b55,transparent 35%);filter:blur(35px);animation:aurora 14s ease-in-out infinite alternate}
 body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.13;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
 @keyframes aurora{to{transform:translate3d(4%, -3%,0) scale(1.12) rotate(7deg)}}
-*{ -webkit-tap-highlight-color:transparent}.wrap{max-width:480px;margin:auto;padding:18px 17px 110px}
+*{ -webkit-tap-highlight-color:transparent}.wrap{max-width:480px;margin:auto;padding:10px 17px 110px}
 .top{display:flex;align-items:center;justify-content:space-between;margin:5px 0 24px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:-.5px}.logo{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),#4bdbd1);box-shadow:0 8px 30px #8d65ff55;position:relative;overflow:hidden}.logo:after{content:"";position:absolute;width:60px;height:10px;background:#ffffff55;transform:rotate(-45deg) translateX(-50px);animation:shine 3s infinite}.logo svg{width:23px;z-index:1}.status{font-size:11px;color:#b9ffe9;border:1px solid #42e3b444;background:#27c99d12;padding:7px 11px;border-radius:30px;display:flex;gap:6px;align-items:center}.dot{width:6px;height:6px;background:#48e7b5;border-radius:50%;box-shadow:0 0 12px #48e7b5;animation:pulse 1.5s infinite}
 .hero{position:relative;padding:26px 21px 24px;border:1px solid #ffffff17;border-radius:28px;background:linear-gradient(145deg,#29214bba,#111b31d9 65%,#102b36b8);overflow:hidden;box-shadow:0 20px 70px #0005;isolation:isolate}
 .hero:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:conic-gradient(from 20deg,var(--a),transparent,var(--b),transparent,var(--pink));filter:blur(35px);opacity:.28;left:-85px;top:-105px;z-index:-1;animation:spin 13s linear infinite}
@@ -36,16 +36,7 @@ h1{font-size:29px;line-height:1.55;margin:0;font-weight:900;letter-spacing:-1px}
 </head>
 <body>
 <main class="wrap">
-<header class="top"><div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5 10 17l9-10" stroke="#11152b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>ممبرینو</div><div class="status"><i class="dot"></i> سرویس فعال</div></header>
-<section class="hero">
- <div class="eyebrow"><span>✦ نسل جدید رشد کانال</span> تجربه‌ای متفاوت</div>
- <h1>کانالت رو ببر<br><em>به سطح بعدی!</em></h1>
- <p>رشد هوشمند، سفارش آسان و گزارش شفاف؛ همه‌چیز برای دیده‌شدن بیشتر کانالت.</p>
- <div class="hero-bottom"><button class="cta" onclick="document.querySelector('#packages').scrollIntoView({behavior:'smooth'})">شروع سفارش <b>←</b></button><div class="mini-proof">✧ سریع · ساده · شفاف</div></div>
- <div class="orbit"></div><div class="orb-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-</section>
-<div class="section-head"><h2>یک نگاه به ممبرینو</h2><small>رشد با برنامه</small></div>
-<section class="stats"><div class="stat"><strong>۲۴/۷</strong><span>ثبت سفارش</span></div><div class="stat"><strong>۱۰۰٪</strong><span>شفافیت سفارش</span></div><div class="stat"><strong>∞</strong><span>پیگیری آسان</span></div></section>
+
 <div class="section-head" id="packages"><h2>انتخاب نوع ممبر</h2><small>تعرفه ممبر و سین را انتخاب کن</small></div>
 <section class="packages">
  <div class="pack selected" data-type="religious" data-price="200000" onclick="chooseType(this)">
@@ -80,13 +71,6 @@ h1{font-size:29px;line-height:1.55;margin:0;font-weight:900;letter-spacing:-1px}
  <label class="field-label">تعداد دلخواه</label><div class="range-row"><span>تعداد اعضا</span><strong id="countLabel">۱۰۰ نفر</strong></div><input class="range" id="countRange" type="range" min="100" max="10000" step="100" value="100" oninput="customCount(this.value)">
  <div class="summary"><span>مبلغ قابل پرداخت</span><strong id="total">۷۹,۰۰۰ تومان</strong></div>
  <button class="submit" id="copyOrderBtn" onclick="openOrderModal()">ادامه <span>←</span></button>
-</section>
-<div class="section-head"><h2>چرا ممبرینو؟</h2><small>جزئیات مهم، ساده شده</small></div>
-<section class="features">
- <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></i><b>شفافیت سفارش</b><small>وضعیت سفارش و جزئیات قابل پیگیری</small></div>
- <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17"/><path d="M8 15v-4m5 4V7m5 8V3"/></svg></i><b>گزارش رشد</b><small>نمایش روند و نتیجه سفارش‌ها</small></div>
- <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg></i><b>پشتیبانی</b><small>راه ارتباطی مشخص برای پیگیری</small></div>
- <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14Z"/></svg></i><b>تجربه روان</b><small>طراحی سبک و مناسب موبایل و ایتا</small></div>
 </section>
 </main>
 <div class="bottom"><nav class="nav"><a class="active" href="#"><span><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z"/></svg></span>خانه</a><a href="#packages"><span><svg viewBox="0 0 24 24"><path d="m12 2 2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2Z"/></svg></span>بسته‌ها</a><a href="#order"><span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>سفارش</a><a href="#order"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>پیگیری</a></nav></div>
