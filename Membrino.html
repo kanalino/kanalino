@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090b18"><title>ممبرینو | رشد هوشمند کانال</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#090b18;--panel:rgba(22,25,48,.72);--line:rgba(255,255,255,.1);--muted:#9ba3c5;--white:#f7f8ff;--a:#9b6cff;--b:#37d9cf;--pink:#ff68b5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'Vazirmatn',Tahoma,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-30%;z-index:-3;background:radial-gradient(ellipse at 18% 18%,#46247766,transparent 35%),radial-gradient(ellipse at 85% 35%,#006d7860,transparent 34%),radial-gradient(ellipse at 50% 90%,#56234b55,transparent 35%);filter:blur(35px);animation:aurora 14s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.13;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+@keyframes aurora{to{transform:translate3d(4%, -3%,0) scale(1.12) rotate(7deg)}}
+*{ -webkit-tap-highlight-color:transparent}.wrap{max-width:480px;margin:auto;padding:18px 17px 110px}
+.top{display:flex;align-items:center;justify-content:space-between;margin:5px 0 24px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:-.5px}.logo{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),#4bdbd1);box-shadow:0 8px 30px #8d65ff55;position:relative;overflow:hidden}.logo:after{content:"";position:absolute;width:60px;height:10px;background:#ffffff55;transform:rotate(-45deg) translateX(-50px);animation:shine 3s infinite}.logo svg{width:23px;z-index:1}.status{font-size:11px;color:#b9ffe9;border:1px solid #42e3b444;background:#27c99d12;padding:7px 11px;border-radius:30px;display:flex;gap:6px;align-items:center}.dot{width:6px;height:6px;background:#48e7b5;border-radius:50%;box-shadow:0 0 12px #48e7b5;animation:pulse 1.5s infinite}
+.hero{position:relative;padding:26px 21px 24px;border:1px solid #ffffff17;border-radius:28px;background:linear-gradient(145deg,#29214bba,#111b31d9 65%,#102b36b8);overflow:hidden;box-shadow:0 20px 70px #0005;isolation:isolate}
+.hero:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:conic-gradient(from 20deg,var(--a),transparent,var(--b),transparent,var(--pink));filter:blur(35px);opacity:.28;left:-85px;top:-105px;z-index:-1;animation:spin 13s linear infinite}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#ffffff0b 45%,transparent 65%);transform:translateX(-100%);animation:sweep 6s ease-in-out infinite}
+.eyebrow{font-size:11px;color:#c5b5ff;display:flex;align-items:center;gap:7px;margin-bottom:12px}.eyebrow span{background:#a27aff25;padding:5px 9px;border-radius:20px}
+h1{font-size:29px;line-height:1.55;margin:0;font-weight:900;letter-spacing:-1px}h1 em{font-style:normal;background:linear-gradient(90deg,#c7a8ff,#63f1df,#ff9bd1);background-size:200%;background-clip:text;color:transparent;animation:grad 5s linear infinite}
+.hero p{font-size:12px;color:#b4bad4;line-height:2;margin:9px 0 19px;max-width:270px}
+.hero-bottom{display:flex;align-items:center;justify-content:space-between}.cta{border:0;color:#101124;font:800 13px inherit;background:linear-gradient(100deg,#c5a5ff,#6be8df);padding:12px 17px;border-radius:14px;box-shadow:0 8px 24px #8f6bff44;cursor:pointer;transition:.25s}.cta:active{transform:scale(.95)}.mini-proof{font-size:10px;color:#aab3d2;display:flex;align-items:center;gap:6px}
+.orbit{position:absolute;left:17px;top:43px;width:112px;height:112px;border:1px solid #ffffff20;border-radius:50%;animation:spin 16s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border-radius:50%;width:9px;height:9px;background:#71e9db;box-shadow:0 0 20px #71e9db;top:12px;left:13px}.orbit:after{width:6px;height:6px;background:#d3a6ff;top:auto;left:auto;bottom:7px;right:19px}.orb-core{position:absolute;left:45px;top:72px;width:55px;height:55px;border-radius:19px;background:linear-gradient(135deg,#a17aff,#4cd8d0);display:grid;place-items:center;box-shadow:0 0 40px #9871ff88;transform:rotate(-12deg);animation:float 4s ease-in-out infinite}.orb-core svg{width:27px;height:27px;fill:none;stroke:#11152b;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(12deg)}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:27px 2px 13px}.section-head h2{font-size:16px;margin:0;font-weight:800}.section-head small{font-size:10px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{border:1px solid var(--line);border-radius:17px;background:#ffffff08;padding:13px 10px;text-align:center;backdrop-filter:blur(12px);animation:rise .7s both}.stat:nth-child(2){animation-delay:.1s}.stat:nth-child(3){animation-delay:.2s}.stat strong{font-size:18px;display:block;background:linear-gradient(90deg,#fff,#a9f5e9);background-clip:text;color:transparent}.stat span{font-size:9px;color:var(--muted)}
+.packages{display:grid;gap:10px}.pack{position:relative;display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(110deg,#ffffff0b,#ffffff04);cursor:pointer;transition:.25s;overflow:hidden}.pack:active{transform:scale(.985)}.pack.selected{border-color:#a88affaa;background:linear-gradient(110deg,#9c76ff24,#42d8ce12);box-shadow:0 0 0 1px #9c76ff22,0 12px 30px #7655ce18}.pack.selected:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent,#ffffff0b,transparent);transform:translateX(-100%);animation:sweep 3s infinite}
+.pack-icon{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#9e7aff33,#51dace20);font-size:21px;flex-shrink:0}.pack-icon svg{width:23px;height:23px;fill:none;stroke:#cbb6ff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.pack-info{flex:1}.pack-info b{font-size:13px;display:block}.pack-info small{font-size:10px;color:var(--muted)}.price{text-align:left;white-space:nowrap}.price b{display:block;font-size:14px}.price small{font-size:9px;color:var(--muted)}.check{width:19px;height:19px;border:1px solid #ffffff44;border-radius:50%;display:grid;place-items:center;font-size:11px}.selected .check{background:linear-gradient(135deg,var(--a),var(--b));border:0;color:#101124}
+.popular{position:absolute;left:13px;top:0;background:linear-gradient(90deg,#b38aff,#ff8ec8);color:#241333;font-size:8px;font-weight:900;padding:3px 9px;border-radius:0 0 8px 8px}
+.order{margin-top:22px;border:1px solid #ffffff18;border-radius:23px;padding:17px;background:linear-gradient(145deg,#1d2140bb,#101827cc);box-shadow:0 16px 40px #0003}.order-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.order-title b{font-size:14px;display:flex;align-items:center;gap:7px}.tiny-spark{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:8px;background:#a88aff20;color:#c9b4ff}.tiny-spark svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.order-title span{font-size:10px;color:#7ce6d8}.field-label{font-size:10px;color:#b7bfd9;display:block;margin:13px 2px 7px}.field{width:100%;border:1px solid #ffffff1a;border-radius:13px;background:#090e1e99;color:white;padding:13px 14px;font:12px 'Vazirmatn';outline:none;transition:.2s}.field:focus{border-color:#9c80ff;box-shadow:0 0 0 3px #9c80ff18}.field::placeholder{color:#69728e}.range-row{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#b6bfd9}.range-row strong{font-size:15px;color:#fff}.range{width:100%;accent-color:#a68aff;margin:13px 0 3px}
+.summary{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff14;margin-top:16px;padding-top:14px}.summary span{font-size:11px;color:var(--muted)}.summary strong{font-size:19px;background:linear-gradient(90deg,#d0b4ff,#72e8db);background-clip:text;color:transparent}.submit{width:100%;margin-top:14px;padding:14px;border:0;border-radius:14px;background:linear-gradient(100deg,#b394ff,#65e6d9);color:#11142a;font:900 13px 'Vazirmatn';box-shadow:0 10px 28px #8c6bff33;cursor:pointer;transition:.25s}.submit:active{transform:scale(.98)}.note{font-size:9px;color:#7e88a8;line-height:1.9;text-align:center;margin:10px 0 0}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:9px}.feature{padding:13px;border:1px solid var(--line);border-radius:16px;background:#ffffff07}.feature i{font-style:normal;font-size:18px;display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#a88aff18;color:#c9b4ff}.feature i svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.feature b{display:block;font-size:11px;margin:7px 0 3px}.feature small{font-size:9px;color:var(--muted);line-height:1.8}
+.bottom{position:fixed;bottom:0;left:0;right:0;z-index:10;padding:10px max(17px,calc((100vw - 446px)/2)) calc(10px + env(safe-area-inset-bottom));background:linear-gradient(0deg,#090b18 65%,#090b18dd,transparent);backdrop-filter:blur(8px)}.nav{max-width:446px;margin:auto;display:flex;justify-content:space-around;border:1px solid #ffffff18;border-radius:19px;background:#151a30ed;padding:9px 5px;box-shadow:0 10px 35px #0006}.nav a{color:#818aa9;text-decoration:none;font-size:9px;text-align:center;min-width:55px}.nav a span{display:grid;place-items:center;height:22px;margin-bottom:3px}.nav a span svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.nav a.active{color:#bda4ff}
+.modal-backdrop{position:fixed;inset:0;z-index:40;background:#030611a8;backdrop-filter:blur(5px);display:none;align-items:flex-end;justify-content:center;padding:16px}.modal-backdrop.show{display:flex;animation:fadeIn .18s ease-out}@keyframes fadeIn{from{opacity:0}to{opacity:1}}.order-modal{width:min(100%,420px);border:1px solid #ffffff20;border-radius:24px;background:linear-gradient(145deg,#242344,#111a2b);box-shadow:0 24px 80px #0009;padding:20px;animation:sheetUp .22s ease-out}@keyframes sheetUp{from{transform:translateY(22px);opacity:.7}to{transform:translateY(0);opacity:1}}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.modal-head b{font-size:14px}.modal-close{width:30px;height:30px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff0b;color:#dce1f6;font-size:19px;cursor:pointer}.modal-copy{font-size:11px;line-height:2.1;color:#c0c8e0;margin:0 0 15px}.modal-tip{display:flex;gap:9px;align-items:flex-start;padding:10px 12px;border:1px solid #65e6d933;background:#65e6d90c;border-radius:13px;font-size:10px;line-height:1.9;color:#a8e9df;margin-bottom:15px}.modal-action{width:100%;border:0;border-radius:14px;padding:14px;background:linear-gradient(100deg,#b394ff,#65e6d9);color:#11142a;font:900 12px 'Vazirmatn';cursor:pointer}.modal-action:disabled{opacity:.6}.toast{position:fixed;left:50%;bottom:95px;transform:translate(-50%,20px);background:#202744;border:1px solid #ffffff22;padding:11px 16px;border-radius:13px;font-size:11px;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;z-index:30}.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 2px #48e7b5}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-9px) rotate(4deg)}}@keyframes shine{0%,55%{transform:rotate(-45deg) translateX(-70px)}100%{transform:rotate(-45deg) translateX(100px)}}@keyframes sweep{0%,25%{transform:translateX(-110%)}65%,100%{transform:translateX(110%)}}@keyframes grad{to{background-position:200% center}}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(min-width:520px){body{padding-top:12px}.wrap{padding-top:20px}.bottom{bottom:12px}.hero{padding:30px 24px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top"><div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5 10 17l9-10" stroke="#11152b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>ممبرینو</div><div class="status"><i class="dot"></i> سرویس فعال</div></header>
+<section class="hero">
+ <div class="eyebrow"><span>✦ نسل جدید رشد کانال</span> تجربه‌ای متفاوت</div>
+ <h1>کانالت رو ببر<br><em>به سطح بعدی!</em></h1>
+ <p>رشد هوشمند، سفارش آسان و گزارش شفاف؛ همه‌چیز برای دیده‌شدن بیشتر کانالت.</p>
+ <div class="hero-bottom"><button class="cta" onclick="document.querySelector('#packages').scrollIntoView({behavior:'smooth'})">شروع سفارش <b>←</b></button><div class="mini-proof">✧ سریع · ساده · شفاف</div></div>
+ <div class="orbit"></div><div class="orb-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+</section>
+<div class="section-head"><h2>یک نگاه به ممبرینو</h2><small>رشد با برنامه</small></div>
+<section class="stats"><div class="stat"><strong>۲۴/۷</strong><span>ثبت سفارش</span></div><div class="stat"><strong>۱۰۰٪</strong><span>شفافیت سفارش</span></div><div class="stat"><strong>∞</strong><span>پیگیری آسان</span></div></section>
+<div class="section-head" id="packages"><h2>انتخاب نوع ممبر</h2><small>تعرفه ممبر و سین را انتخاب کن</small></div>
+<section class="packages">
+ <div class="pack selected" data-type="religious" data-price="200000" onclick="chooseType(this)">
+  <div class="pack-icon"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-8l7-5 7 5v8M9 20v-5h6v5M12 2v3M10 4h4M4 10l-1-2M20 10l1-2"/></svg></div>
+  <div class="pack-info"><b>ممبر مذهبی</b><small>۱۰۰ عضو · تعرفه ویژه</small></div>
+  <div class="price"><b>۲۰۰,۰۰۰</b><small>تومان / هر ۱۰۰</small></div><div class="check">✓</div>
+ </div>
+ <div class="pack" data-type="simple" data-price="150000" onclick="chooseType(this)">
+  <div class="pack-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-4 3.4-6 8-6s7.3 2 8 6"/></svg></div>
+  <div class="pack-info"><b>ممبر ساده بدون ریزش تضمینی</b><small>۱۰۰ عضو · بدون ریزش تضمینی</small></div>
+  <div class="price"><b>۱۵۰,۰۰۰</b><small>تومان / هر ۱۰۰</small></div><div class="check">✓</div>
+ </div>
+ <div class="pack" data-type="low" data-price="40000" onclick="chooseType(this)">
+  <div class="pack-icon"><svg viewBox="0 0 24 24"><path d="M4 17 9 12l4 3 7-8"/><path d="M14 7h6v6"/></svg></div>
+  <div class="pack-info"><b>ممبر با ریزش کم</b><small>ریزش اعلامی ۱۰ تا ۲۰ درصد</small></div>
+  <div class="price"><b>۴۰,۰۰۰</b><small>تومان / هر ۱۰۰</small></div><div class="check">✓</div>
+ </div>
+ <div class="pack" data-type="medium" data-price="30000" onclick="chooseType(this)">
+  <div class="pack-icon"><svg viewBox="0 0 24 24"><path d="m4 7 5 5 4-4 7 8"/><path d="M14 16h6v-6"/></svg></div>
+  <div class="pack-info"><b>ممبر با ریزش متوسط</b><small>ریزش اعلامی ۴۰ تا ۶۰ درصد</small></div>
+  <div class="price"><b>۳۰,۰۰۰</b><small>تومان / هر ۱۰۰</small></div><div class="check">✓</div>
+ </div>
+ <div class="pack" data-type="views" data-price="20000" data-unit="1000" onclick="chooseType(this)">
+  <div class="pack-icon"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+  <div class="pack-info"><b>سین (بازدید)</b><small>۱,۰۰۰ سین · تعرفه بازدید</small></div>
+  <div class="price"><b>۲۰,۰۰۰</b><small>تومان / هر ۱,۰۰۰</small></div><div class="check">✓</div>
+ </div>
+</section>
+<section class="order" id="order">
+ <div class="order-title"><b><span class="tiny-spark"><svg viewBox="0 0 24 24"><path d="m12 2 2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2Z"/></svg></span> ثبت سفارش جدید</b><span>● آماده ثبت</span></div>
+ <label class="field-label" for="channel">لینک عمومی کانال ایتا</label><input class="field" id="channel" placeholder="مثلاً https://eitaa.com/yourchannel" dir="ltr">
+ <label class="field-label">تعداد دلخواه</label><div class="range-row"><span>تعداد اعضا</span><strong id="countLabel">۱۰۰ نفر</strong></div><input class="range" id="countRange" type="range" min="100" max="10000" step="100" value="100" oninput="customCount(this.value)">
+ <div class="summary"><span>مبلغ قابل پرداخت</span><strong id="total">۷۹,۰۰۰ تومان</strong></div>
+ <button class="submit" id="copyOrderBtn" onclick="openOrderModal()">ادامه <span>←</span></button>
+</section>
+<div class="section-head"><h2>چرا ممبرینو؟</h2><small>جزئیات مهم، ساده شده</small></div>
+<section class="features">
+ <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></i><b>شفافیت سفارش</b><small>وضعیت سفارش و جزئیات قابل پیگیری</small></div>
+ <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17"/><path d="M8 15v-4m5 4V7m5 8V3"/></svg></i><b>گزارش رشد</b><small>نمایش روند و نتیجه سفارش‌ها</small></div>
+ <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg></i><b>پشتیبانی</b><small>راه ارتباطی مشخص برای پیگیری</small></div>
+ <div class="feature"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14Z"/></svg></i><b>تجربه روان</b><small>طراحی سبک و مناسب موبایل و ایتا</small></div>
+</section>
+</main>
+<div class="bottom"><nav class="nav"><a class="active" href="#"><span><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z"/></svg></span>خانه</a><a href="#packages"><span><svg viewBox="0 0 24 24"><path d="m12 2 2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2Z"/></svg></span>بسته‌ها</a><a href="#order"><span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>سفارش</a><a href="#order"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>پیگیری</a></nav></div>
+<div class="modal-backdrop" id="orderModal" onclick="if(event.target===this)closeOrderModal()">
+ <div class="order-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-head"><b id="modalTitle">ادامه ثبت سفارش</b><button class="modal-close" onclick="closeOrderModal()" aria-label="بستن">×</button></div>
+  <p class="modal-copy">درخواستت آماده است. با زدن دکمه زیر، متن سفارش کپی و گفت‌وگوی ربات ممبرینو باز می‌شود؛ فقط متن کپی‌شده را در چت ربات ارسال کن تا سفارش ثبت شود.</p>
+  <div class="modal-tip"><span>ⓘ</span><span>بعد از باز شدن ربات، داخل کادر پیام نگه‌دار و «جای‌گذاری» را بزن، سپس پیام را ارسال کن.</span></div>
+  <button class="modal-action" id="modalCopyBtn" onclick="copyAndOpenBot()">کپی درخواست و باز کردن ربات</button>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+let selectedCount=100, selectedPrice=200000, selectedType='religious', selectedUnit=100;
+const fmt=n=>Number(n).toLocaleString('fa-IR');
+function chooseType(el){
+ document.querySelectorAll('.pack').forEach(x=>x.classList.remove('selected'));
+ el.classList.add('selected');
+ selectedType=el.dataset.type;
+ selectedPrice=Number(el.dataset.price);
+ selectedUnit=Number(el.dataset.unit||100);
+ const range=document.getElementById('countRange');
+ if(selectedUnit===1000){
+   range.min=1000;range.max=100000;range.step=1000;
+   selectedCount=1000;
+ }else{
+   range.min=100;range.max=10000;range.step=100;
+   selectedCount=100;
+ }
+ range.value=selectedCount;
+ update();
+}
+function customCount(v){selectedCount=Number(v);update();}
+function update(){
+ const total=selectedPrice*(selectedCount/selectedUnit);
+ const unitLabel=selectedUnit===1000?' بازدید':' نفر';
+ document.getElementById('countLabel').textContent=fmt(selectedCount)+unitLabel;
+ document.getElementById('total').textContent=fmt(total)+' تومان';
+}
+function toast(t){
+ let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');
+ setTimeout(()=>x.classList.remove('show'),2600);
+}
+async function copyText(text){
+ try{
+   if(navigator.clipboard && window.isSecureContext){
+     await navigator.clipboard.writeText(text);
+     return true;
+   }
+ }catch(e){}
+ const area=document.createElement('textarea');
+ area.value=text;area.setAttribute('readonly','');
+ area.style.position='fixed';area.style.opacity='0';area.style.top='0';
+ document.body.appendChild(area);area.select();area.setSelectionRange(0,area.value.length);
+ let ok=false;
+ try{ok=document.execCommand('copy');}catch(e){}
+ area.remove();return ok;
+}
+function openOrderModal(){
+ const link=document.getElementById('channel').value.trim();
+ if(!link){toast('اول لینک عمومی کانالت رو وارد کن');document.getElementById('channel').focus();return}
+ if(!/^https?:\/\/(?:www\.)?eitaa\.(?:com|ir)\/[A-Za-z0-9_]+(?:\/\S*)?$/i.test(link)){
+   toast('لطفاً لینک عمومی معتبر ایتا رو وارد کن');return;
+ }
+ document.getElementById('orderModal').classList.add('show');
+}
+function closeOrderModal(){document.getElementById('orderModal').classList.remove('show');}
+async function copyAndOpenBot(){
+ const serviceNames={religious:'ممبر مذهبی',simple:'ممبر ساده بدون ریزش تضمینی',low:'ممبر با ریزش کم',medium:'ممبر با ریزش متوسط',views:'سین (بازدید)'};
+ const link=document.getElementById('channel').value.trim();
+ const request=['/send','سرویس: '+serviceNames[selectedType],'لینک: '+link,'تعداد: '+selectedCount,'مبلغ: '+(selectedPrice*(selectedCount/selectedUnit))+' تومان'].join('\n');
+ const btn=document.getElementById('modalCopyBtn');btn.disabled=true;btn.textContent='در حال کپی…';
+ const ok=await copyText(request);
+ btn.disabled=false;btn.textContent='کپی درخواست و باز کردن ربات';
+ if(!ok){toast('کپی انجام نشد؛ مجوز کپی مرورگر را بررسی کن');return}
+ toast('درخواست کپی شد؛ ربات در حال باز شدن است');
+ setTimeout(()=>{window.location.href='https://eitaa.com/KALB_1_2_8';},350);
+}
+update();
+</script>
+</body></html>
