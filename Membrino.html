@@ -79,7 +79,7 @@ h1{font-size:29px;line-height:1.55;margin:0;font-weight:900;letter-spacing:-1px}
   <div class="modal-head"><b id="modalTitle">ادامه ثبت سفارش</b><button class="modal-close" onclick="closeOrderModal()" aria-label="بستن">×</button></div>
   <p class="modal-copy">درخواستت آماده است. با زدن دکمه زیر، متن سفارش کپی و گفت‌وگوی ربات ممبرینو باز می‌شود؛ فقط متن کپی‌شده را در چت ربات ارسال کن تا سفارش ثبت شود.</p>
   <div class="modal-tip"><span>ⓘ</span><span>بعد از باز شدن ربات، داخل کادر پیام نگه‌دار و «جای‌گذاری» را بزن، سپس پیام را ارسال کن.</span></div>
-  <button class="modal-action" id="modalCopyBtn" onclick="copyAndOpenBot()">کپی درخواست و باز کردن ربات</button>
+  <a class="modal-action" id="modalCopyBtn" href="https://eitaa.com/Memberinobot" target="_blank" rel="noopener noreferrer" onclick="copyRequestForBot()">کپی درخواست و باز کردن ربات</a>
  </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -138,16 +138,15 @@ function openOrderModal(){
  document.getElementById('orderModal').classList.add('show');
 }
 function closeOrderModal(){document.getElementById('orderModal').classList.remove('show');}
-async function copyAndOpenBot(){
+function copyRequestForBot(){
  const serviceNames={religious:'ممبر مذهبی',simple:'ممبر ساده بدون ریزش تضمینی',low:'ممبر با ریزش کم',medium:'ممبر با ریزش متوسط',views:'سین (بازدید)'};
  const link=document.getElementById('channel').value.trim();
  const request=['/send','سرویس: '+serviceNames[selectedType],'لینک: '+link,'تعداد: '+selectedCount,'مبلغ: '+(selectedPrice*(selectedCount/selectedUnit))+' تومان'].join('\n');
- const btn=document.getElementById('modalCopyBtn');btn.disabled=true;btn.textContent='در حال کپی…';
- const ok=await copyText(request);
- btn.disabled=false;btn.textContent='کپی درخواست و باز کردن ربات';
- if(!ok){toast('کپی انجام نشد؛ مجوز کپی مرورگر را بررسی کن');return}
- toast('درخواست کپی شد؛ ربات در حال باز شدن است');
- setTimeout(()=>{window.location.href='https://eitaa.com/Memberinobot';},350);
+ // شروع کپی بدون await؛ خود لینک به صورت anchor و در همان کلیک کاربر باز می‌شود.
+ copyText(request).then(ok=>{
+   if(ok) toast('درخواست کپی شد؛ آن را در گفت‌وگوی ربات جای‌گذاری و ارسال کن');
+   else toast('ربات باز شد؛ متن درخواست را در صورت نیاز دستی کپی کن');
+ }).catch(()=>toast('ربات باز شد؛ کپی خودکار انجام نشد'));
 }
 update();
 </script>
